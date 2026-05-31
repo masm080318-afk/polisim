@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { font-size: 15px; }
+
+  body {
+    font-family: 'Inter', 'SF Pro Text', system-ui, -apple-system, sans-serif;
+    background: #f4f3ef;
+    color: #18171a;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root { min-height: 100vh; display: flex; flex-direction: column; }
+
+  input, button { font-family: inherit; }
+
+  ::selection { background: #18171a14; }
+}
